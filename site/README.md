@@ -33,7 +33,7 @@ Cloudflare-Einstellungen, die aus bleiben müssen (sie injizieren Skripte oder v
 
 - Kein Consent-Banner, Offenlegung im Abschnitt Datenschutz. Das Skript ist cookielos, liest nur den localStorage-Schlüssel `plausible_ignore`.
 - Der Snippet steht am Ende von `<head>`. Die CSP erlaubt `plausible.io` für Skript und `connect-src` und lässt das Inline-Init per Hash zu. Ändert sich dessen Text (auch nur Leerzeichen), den `sha256` in `_headers` neu berechnen: Hash über den Text zwischen `<script>` und `</script>` inklusive führendem und folgendem Zeilenumbruch, base64 des SHA-256.
-- Ziele im Plausible-Dashboard anlegen: `Film anfragen`, `Kontakt Mail` (CSS-Klassen `plausible-event-name=...` an den zwei mailto-Buttons, ohne Skript wirkungslos) und `Outbound Link: Click`.
+- Ziele im Plausible-Dashboard anlegen: `Film anfragen` (Button "Film zu „Im Bann des Glücks“ anfragen" im Show-Feature `#aktuell`; Anker bleibt `#aktuell`, damit alte Links und `_redirects` gelten), `Kontakt Mail` (CSS-Klassen `plausible-event-name=...` an den zwei mailto-Buttons, ohne Skript wirkungslos) und `Outbound Link: Click`.
 - Kein Proxy. Läuft das Skript lokal (`localhost`) oder unter Automation, sendet es nichts.
 - `connect-src 'self'` ist nötig, weil Lighthouse `robots.txt` und `llms.txt` im Seitenkontext lädt; ohne fällt der SEO-Wert auf 92.
 

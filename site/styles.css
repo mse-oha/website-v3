@@ -104,12 +104,31 @@ a.frame:hover img{transform:scale(1.03)}
 .lit .lt p:not(.eyebrow){max-width:46ch}
 .lit .note{margin-left:.8rem}
 
-/* current show */
-.now .poster{grid-column:1/span 5}
-.now .txt{grid-column:7/span 6;align-self:center}
-.now .when{display:inline-block;margin:.4rem 0 1.4rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:var(--r);color:var(--beige);font-weight:500}
-.now .filmpic{margin-top:1.2rem}
-.now .acts{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.8rem}
+/* last show feature: heading first on mobile, poster beside head+story from 900px */
+.feat{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(28px,4vw,64px);row-gap:clamp(20px,3vw,32px);align-items:start}
+.feat>*{grid-column:1/-1}
+.now h2{font-size:clamp(3rem,8.4vw,5.6rem);line-height:1;letter-spacing:-.025em;margin-bottom:1.2rem}
+.now h2 span{display:block;font-weight:300}
+.now .sub{margin:0 0 1.2rem;font:500 clamp(1.25rem,2.4vw,1.7rem)/1.3 var(--head);color:var(--ink)}
+.now .when{display:inline-block;padding:.35rem .8rem;border:1px solid var(--line);border-radius:var(--r);color:var(--beige);font-weight:500;font-size:.95rem;line-height:1.5}
+.now .poster{max-width:420px}
+.now .stage{margin-top:clamp(40px,7vw,88px)}
+.now .stage img{aspect-ratio:3/2;object-fit:cover;object-position:50% 58%}
+.filmcall{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(20px,3vw,32px);padding:clamp(18px,3vw,36px);border:1px solid var(--line);border-left:4px solid var(--y);border-radius:var(--r);background:var(--bg2)}
+.filmcall>*{grid-column:1/-1}
+.filmcall .filmpic{max-width:420px}
+.filmcall h3{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:300;margin-bottom:.8rem}
+.filmcall h3 b{font-weight:800}
+.filmcall p{font-size:1.15rem}
+.filmcall .acts{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:center;margin-top:1.4rem}
+@media (min-width:900px){
+  .now .nh{grid-column:7/span 6;grid-row:1;align-self:end}
+  .now .poster{grid-column:1/span 5;grid-row:1/span 2;max-width:none}
+  .now .txt{grid-column:7/span 6;grid-row:2}
+  .now .stage img{aspect-ratio:21/9}
+  .filmcall .filmpic{grid-column:1/span 5;max-width:none}
+  .filmcall .fc-txt{grid-column:7/span 6}
+}
 @supports (animation-timeline:view()){
   @media (prefers-reduced-motion:no-preference){
     .curtain{animation:curtain linear both;animation-timeline:view();animation-range:entry 10% cover 38%}
@@ -223,9 +242,8 @@ dialog img{max-width:min(94vw,1200px);max-height:86dvh;width:auto;height:auto;ob
 
 /* responsive */
 @media (max-width:900px){
-  .now .poster{grid-column:1/-1;max-width:420px}
   .lit .lp,.lit .lt{grid-column:1/-1}.lit .lp{max-width:260px}
-  .now .txt,.who .q,.who .g,.join .txt,.join .pic{grid-column:1/-1}
+  .who .q,.who .g,.join .txt,.join .pic{grid-column:1/-1}
   .show .poster{grid-column:1/-1;max-width:340px}
   .show .body{grid-column:1/-1}
   .hist-head h2,.hist-head p,.sam .body,.sam .poster,.vids .vh,.vids ul{grid-column:1/-1}
