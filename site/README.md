@@ -39,8 +39,6 @@ Cloudflare-Einstellungen, die aus bleiben müssen (sie injizieren Skripte oder v
 
 ## TODO-Marker (im HTML als Kommentar)
 
-- `TODO Sven: confirm contact address` (zweimal) - mailto an vkanoldt@aol.com (private AOL-Adresse); Vereins- oder Rollenadresse?
-- `TODO Sven: confirm datenschutz@sporttheater.de exists and who reads it` - Datenschutz.
 - `TODO Sven: have the club's Datenschutzbeauftragter confirm the Plausible wording` - Datenschutz, Abschnitt Reichweitenmessung (kein Banner, Rechtsgrundlage, AV-Vertrag, Cloudflare als Empfänger).
 - `TODO Sven: log retention at Cloudflare and EU-US transfer basis ...` - Datenschutz, Server-Logfiles.
 
