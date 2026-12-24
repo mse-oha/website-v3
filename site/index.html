@@ -3,44 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Münchner Sporttheater Ensemble | Akrobatik, Luftartistik und Theater in Oberhaching</title>
-<meta name="description" content="Münchner Sporttheater Ensemble, ein Projekt des TSV Oberhaching e.V. Akrobatik, Luftartistik und Theater auf der Bühne.">
+<title>Münchner Sporttheater Ensemble | Akrobatik &amp; Luftartistik</title>
+<meta name="description" content="Münchner Sporttheater Ensemble des TSV Oberhaching-Deisenhofen: Akrobatik, Luftartistik und Theater seit 1988. Training freitags in Oberhaching bei München.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.sporttheater.de/">
 <meta name="theme-color" content="#0b0b0c">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="Münchner Sporttheater Ensemble">
-<meta property="og:title" content="Münchner Sporttheater Ensemble">
-<meta property="og:description" content="Ein Projekt des TSV Oberhaching e.V. Akrobatik, Luftartistik und Theater auf der Bühne.">
+<meta property="og:title" content="Münchner Sporttheater Ensemble | Akrobatik &amp; Luftartistik">
+<meta property="og:description" content="Sporttheater-Gruppe des TSV Oberhaching-Deisenhofen e.V.: Akrobatik, Luftartistik und Theater seit 1988. Training freitags in Oberhaching bei München.">
 <meta property="og:url" content="https://www.sporttheater.de/">
 <meta property="og:image" content="https://www.sporttheater.de/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="Luftartistik- und Leiterformation des Münchner Sporttheater Ensembles auf bunt beleuchteter Bühne">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Münchner Sporttheater Ensemble | Akrobatik &amp; Luftartistik">
+<meta name="twitter:description" content="Akrobatik, Luftartistik und Theater seit 1988. Training freitags in Oberhaching bei München.">
+<meta name="twitter:image" content="https://www.sporttheater.de/img/og.jpg">
+<meta name="twitter:image:alt" content="Luftartistik- und Leiterformation des Münchner Sporttheater Ensembles auf bunt beleuchteter Bühne">
 <link rel="preload" href="fonts/raleway-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "PerformingGroup",
-  "name": "Münchner Sporttheater Ensemble",
-  "url": "https://www.sporttheater.de/",
-  "description": "Akrobatik, Luftartistik und Theater: Sporttheater-Ensemble des TSV Oberhaching-Deisenhofen e.V.",
-  "foundingDate": "1988",
-  "logo": "https://www.sporttheater.de/img/logo.svg",
-  "image": "https://www.sporttheater.de/img/og.jpg",
-  "sameAs": ["https://www.instagram.com/sporttheater.muenchen"],
-  "parentOrganization": {"@type": "SportsOrganization", "name": "TSV Oberhaching-Deisenhofen e.V.", "url": "https://tsv-oberhaching.org"},
-  "location": {
-    "@type": "Place",
-    "name": "Turnhalle des Gymnasium Oberhaching",
-    "address": {"@type": "PostalAddress", "streetAddress": "Kastanienallee 20", "postalCode": "82041", "addressLocality": "Oberhaching", "addressCountry": "DE"}
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.sporttheater.de/#website",
+      "url": "https://www.sporttheater.de/",
+      "name": "Münchner Sporttheater Ensemble",
+      "inLanguage": "de-DE",
+      "publisher": {"@id": "https://www.sporttheater.de/#ensemble"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.sporttheater.de/#webpage",
+      "url": "https://www.sporttheater.de/",
+      "name": "Münchner Sporttheater Ensemble | Akrobatik & Luftartistik",
+      "isPartOf": {"@id": "https://www.sporttheater.de/#website"},
+      "about": {"@id": "https://www.sporttheater.de/#ensemble"},
+      "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.sporttheater.de/img/og.jpg", "width": 1200, "height": 630},
+      "inLanguage": "de-DE"
+    },
+    {
+      "@type": ["PerformingGroup", "SportsOrganization"],
+      "@id": "https://www.sporttheater.de/#ensemble",
+      "name": "Münchner Sporttheater Ensemble",
+      "alternateName": "Sporttheater Oberhaching",
+      "url": "https://www.sporttheater.de/",
+      "description": "Akrobatik, Luftartistik und Theater: Sporttheater-Ensemble des TSV Oberhaching-Deisenhofen e.V., seit 1988.",
+      "foundingDate": "1988",
+      "knowsAbout": ["Sporttheater", "Akrobatik", "Luftartistik"],
+      "logo": {"@type": "ImageObject", "url": "https://www.sporttheater.de/img/logo.svg"},
+      "image": "https://www.sporttheater.de/img/og.jpg",
+      "sameAs": ["https://www.instagram.com/sporttheater.muenchen"],
+      "email": "info@tsv-oberhaching.de",
+      "telephone": "+49 89 6136633",
+      "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "info@tsv-oberhaching.de", "availableLanguage": "de"},
+      "address": {"@type": "PostalAddress", "streetAddress": "Bahnhofstr. 13", "postalCode": "82041", "addressLocality": "Oberhaching", "addressRegion": "BY", "addressCountry": "DE"},
+      "parentOrganization": {"@type": "SportsOrganization", "name": "TSV Oberhaching-Deisenhofen e.V.", "url": "https://tsv-oberhaching.org"},
+      "areaServed": {"@type": "AdministrativeArea", "name": "Landkreis München"},
+      "location": {
+        "@type": "Place",
+        "name": "Turnhalle des Gymnasium Oberhaching (Trainingsort)",
+        "address": {"@type": "PostalAddress", "streetAddress": "Kastanienallee 20", "postalCode": "82041", "addressLocality": "Oberhaching", "addressRegion": "BY", "addressCountry": "DE"},
+        "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "19:45", "closes": "22:00"}
+      },
+      "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Training und Mitmachen im Sporttheater", "description": "Sechs Trainingsgruppen: Sporttheater, Artistenwerkstatt, Akruniors, Akromania, Bodyrock, Bodyrock-Kids."}},
+      "subjectOf": [
+        {"@type": "Play", "name": "Im Bann des Glücks", "author": {"@type": "Person", "name": "Nina Hausner"}, "inLanguage": "de", "description": "Eine traurige Zauberin wünscht sich einen perfekten Tag und entzieht den Menschen ihr Glück."},
+        {"@type": "Play", "name": "Der Spagat des Lebens - nutze die Sekunde", "inLanguage": "de"},
+        {"@type": "Play", "name": "Der letzte Gast - ein artistischer Opernkrimi", "author": {"@type": "Person", "name": "Nina Hausner"}, "inLanguage": "de"}
+      ]
+    }
+  ]
 }
+</script>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-k7hHqMgtTzabxNRoZ2nTz.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
 </script>
 </head>
 <body>
@@ -81,8 +131,9 @@
   <div class="wrap">
     <span class="rule" data-in style="--i:0"></span>
     <h1 id="h1"><span data-in style="--i:1">Münchner</span><span data-in style="--i:2"><b>Sporttheater</b></span><span data-in style="--i:3">Ensemble</span></h1>
-    <p class="by" data-in style="--i:4">ein Projekt des <a class="ul" href="https://tsv-oberhaching.org" rel="noopener" target="_blank" rel="noopener noreferrer">TSV Oberhaching e.V.</a></p>
-    <div class="acts" data-in style="--i:5">
+    <p class="tag" data-in style="--i:4">Akrobatik, Luftartistik und Theater aus Oberhaching bei München</p>
+    <p class="by" data-in style="--i:5">ein Projekt des <a class="ul" href="https://tsv-oberhaching.org" rel="noopener noreferrer" target="_blank">TSV Oberhaching-Deisenhofen e.V.</a></p>
+    <div class="acts" data-in style="--i:6">
       <a class="btn" href="#aktuell">Der Film zur Show
         <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
@@ -92,17 +143,18 @@
 <section class="now" id="aktuell" aria-labelledby="h-now">
   <div class="wrap split">
     <div class="poster"><div class="frame curtain"><img src="img/poster-bann-540.webp" srcset="img/poster-bann-540.webp 540w, img/poster-bann-900.webp 900w" sizes="(min-width:900px) 40vw, 90vw" width="900" height="1274" alt="Plakat „Im Bann des Glücks“: eine Zauberin mit Hut und leuchtender Kugel, dazu rote Pilzschirme mit Artisten" loading="lazy" decoding="async"></div>
-      <div class="frame filmpic"><img src="img/film-700.webp" srcset="img/film-700.webp 700w, img/film-1200.webp 1200w" sizes="(min-width:900px) 40vw, 90vw" width="1200" height="900" alt="Aufgeklappte Filmbox zu „Im Bann des Glücks“ mit Szenencollage und Kapitelliste, darin ein USB-Stick" loading="lazy" decoding="async"></div></div>
+      <div class="frame filmpic"><img src="img/film-700.webp" srcset="img/film-480.webp 480w, img/film-700.webp 700w, img/film-1200.webp 1200w" sizes="(min-width:900px) 33vw, 90vw" width="1200" height="900" alt="Aufgeklappte Filmbox zu „Im Bann des Glücks“ mit Szenencollage und Kapitelliste, darin ein USB-Stick" loading="lazy" decoding="async"></div></div>
     <div class="txt">
       <p class="eyebrow">Neu: der Film</p>
       <h2 id="h-now"><b>Im Bann</b> des Glücks <span style="font-weight:300">- der Film</span></h2>
-      <span class="when">Show-Premiere am 3. und 4. Mai 2025</span>
+      <span class="when">Show-Premiere war am 3. und 4. Mai 2025</span>
       <p class="lead">Der Film ist nun fertig. Kontaktiere uns bei Interesse!</p>
       <p>Unsere Geschichte erzählt von einer traurigen Zauberin, die sich einen perfekten Tag wünscht. Deshalb entzieht sie den Menschen ihr Glück, lässt dazu den Luft-Artistik-Ring kreisen und beschwört den freischwebenden Zauberwürfel.</p>
       <p>Natürlich gibt es Prinzessinnen, einen eher sportlichen königlichen Ball, doppelte Diener, einen bekletterbaren Rapunzel-Zopf und natürlich auch ein Quäntchen Glück, damit es am Ende heißen kann: „… und wenn sie nicht gestorben sind, dann leben sie noch heute.“</p>
       <p class="credit"><b>Buch:</b> Nina Hausner &nbsp;·&nbsp; <b>Regie:</b> Verena Kanoldt, Nina Hausner</p>
       <div class="acts">
-        <a class="btn" href="mailto:vkanoldt@aol.com?subject=Film%20Im%20Bann%20des%20Gl%C3%BCcks" target="_blank" rel="noopener noreferrer">Film anfragen</a>
+        <!-- TODO Sven: confirm contact address (private AOL address; consider a club or sporttheater.de role address) -->
+        <a class="btn plausible-event-name=Film+anfragen" href="mailto:vkanoldt@aol.com?subject=Film%20Im%20Bann%20des%20Gl%C3%BCcks" target="_blank" rel="noopener noreferrer">Film anfragen</a>
         <a class="ul" href="#mitmachen">Kontakt</a>
       </div>
     </div>
@@ -116,6 +168,7 @@
       <div class="q">
         <p class="eyebrow">Das Ensemble</p>
         <h2 id="h-wir" style="margin-bottom:1.6rem">Wer sind <b>wir</b>?</h2>
+        <p class="sum">Das Münchner Sporttheater Ensemble ist die Sporttheater-Gruppe des TSV Oberhaching-Deisenhofen e.V. Seit 1988 verbindet das Ensemble Akrobatik, Luftartistik und Schauspiel zu abendfüllenden Shows. Trainiert wird freitags von 19:45 bis 22:00 Uhr in der Turnhalle des Gymnasiums Oberhaching, Kastanienallee 20, 82041 Oberhaching. Leitung: Dr. Verena Kanoldt. Zu den Produktionen zählen „Im Bann des Glücks“, „Der Spagat des Lebens“ und „Der letzte Gast“.</p>
         <blockquote>
           <p style="max-width:none">„Sporttheater ist die bühnenmäßige Umsetzung einer abgeschlossenen Handlung mit sportlichen und musischen Elementen. Der Einsatz von verschiedenartigen sportlichen Fähigkeiten steht dabei gleichberechtigt neben der Verwendung unterschiedlicher Theater-Techniken.“<sup><a href="#fn1" id="r1" aria-label="Fußnote 1">[1]</a></sup></p>
         </blockquote>
@@ -129,12 +182,12 @@
       </div>
     </div>
     <div class="lit">
-      <div class="lp"><div class="frame"><img src="img/lit-540.webp" srcset="img/lit-540.webp 540w, img/lit-900.webp 900w" sizes="(min-width:900px) 24vw, 60vw" width="900" height="1265" alt="Grafik eines lächelnden Mannes mit Heft „Sporttheater“ und Sprechblase „marpi-verlag.de“" loading="lazy" decoding="async"></div></div>
+      <div class="lp"><div class="frame"><img src="img/lit-540.webp" srcset="img/lit-300.webp 300w, img/lit-540.webp 540w, img/lit-900.webp 900w" sizes="(min-width:900px) 19vw, 60vw" width="900" height="1265" alt="Grafik eines lächelnden Mannes mit Heft „Sporttheater“ und Sprechblase „marpi-verlag.de“" loading="lazy" decoding="async"></div></div>
       <div class="lt">
         <p class="eyebrow">Literatur</p>
         <h3>Die Werke rund ums <b>Sporttheater</b></h3>
         <p>Die Werke rund ums Sporttheater, unsere Shows und darüber hinaus sind im Marpi-Verlag veröffentlicht.</p>
-        <a class="btn ghost" href="https://www.marpi-verlag.de/" rel="noopener" target="_blank" rel="noopener noreferrer">Marpi Website</a>
+        <a class="btn ghost" href="https://www.marpi-verlag.de/" rel="noopener noreferrer" target="_blank">Marpi Website</a>
         <span class="note">öffnet marpi-verlag.de</span>
       </div>
     </div>
@@ -168,11 +221,13 @@
       <div class="poster"><div class="frame"><img src="img/poster-spagat-540.webp" srcset="img/poster-spagat-540.webp 540w, img/poster-spagat-900.webp 900w" sizes="(min-width:900px) 30vw, 70vw" width="900" height="1274" alt="Plakat „Der Spagat des Lebens – nutze die Sekunde“: Artistin im Spagat an einem Tuch, daneben ein Reifrock-Gestell" loading="lazy" decoding="async"></div></div>
       <div class="body">
         <h3 id="s-spagat">Der Spagat des Lebens <span style="font-weight:300">- nutze die Sekunde</span></h3>
-        <p>Die Welt: Das wichtigste ist, so viel wie möglich Erleben, also die Maxime: Möglichst Vieles und Verschiedenes im Leben erleben. Durch den Spagat im Leben kann man 2 weit voneinander entfernte Erlebnisse miteinander verbinden. Deshalb ist der Spagat in dieser Welt so wichtig. Dieser Lebensstil kostet viel Energie und die Lebenserwartung ist sehr gering. Um die kurze Lebensspanne mit dieser Maxime zu vereinbaren wird den Menschen durch die Highspeeder (Sie sorgen sich um die Mitmenschen indem sie sie mit Kaffee, Aufputschtabletten und dem Dampf, gewonnen aus dem Experilique, als direkte Infusion über Schläuche, versorgen.) geholfen. Außerdem helfen die Highspeeder indem sie Vorschläge für weitere Erlebnisse bieten, sobald jemand nicht mehr weiß was er tun soll.</p>
+        <p>Die Welt: Das wichtigste ist, so viel wie möglich Erleben, also die Maxime: Möglichst Vieles und Verschiedenes im Leben erleben. Durch den Spagat im Leben kann man 2 weit voneinander entfernte Erlebnisse miteinander verbinden. Deshalb ist der Spagat in dieser Welt so wichtig.</p>
+        <p>Dieser Lebensstil kostet viel Energie und die Lebenserwartung ist sehr gering. Um die kurze Lebensspanne mit dieser Maxime zu vereinbaren wird den Menschen durch die Highspeeder (Sie sorgen sich um die Mitmenschen indem sie sie mit Kaffee, Aufputschtabletten und dem Dampf, gewonnen aus dem Experilique, als direkte Infusion über Schläuche, versorgen.) geholfen.</p>
+        <p>Außerdem helfen die Highspeeder indem sie Vorschläge für weitere Erlebnisse bieten, sobald jemand nicht mehr weiß was er tun soll.</p>
         <div class="film">
           <h4>Film zur Show</h4>
           <p>Wir freuen uns sehr, dass du den Film zu unserer Show kaufen möchtest! Es steckt viel Kreativität, Liebe und Arbeit in dieser Show - daher freuen wir uns ganz besonders.</p>
-          <a class="btn ghost" href="https://forms.gle/qrFDFwfAV1KG5x5x7" rel="noopener" target="_blank" rel="noopener noreferrer">Zur Filmbestellung</a>
+          <a class="btn ghost" href="https://forms.gle/qrFDFwfAV1KG5x5x7" rel="noopener noreferrer" target="_blank">Zur Filmbestellung</a>
           <span class="note">öffnet ein Google-Formular</span>
         </div>
       </div>
@@ -192,7 +247,7 @@
       <div class="poster"><div class="frame"><img src="img/poster-gast-540.webp" srcset="img/poster-gast-540.webp 540w, img/poster-gast-900.webp 900w" sizes="(min-width:900px) 30vw, 70vw" width="900" height="1351" alt="Plakat „Der letzte Gast – ein artistischer Opernkrimi“: Luftartistin im Scheinwerferlicht und eine überraschte Sängerin" loading="lazy" decoding="async"></div></div>
       <div class="body">
         <h3 id="s-gast">Der letzte Gast <span style="font-weight:300">- ein artistischer Opernkrimi</span></h3>
-        <p>Bei ihrem Besuch in der kurz vor dem Abriss stehendenden „Oper Haching“ macht die junge Opernsängerin Julia (Julia Häusler) Bekanntschaft mit den 3 Geistern (Lioba Schweiger, Lilly und Luka Kühn) und ihren grauen Gefolgsleuten. Eine quälende Frage lässt ihnen keine Ruhe: „Warum sitzt er da, das Gesicht verborgen, noch lange nachdem alle anderen Gäste gegangen sind?“ Das Schicksal des „letzten Gastes“ ist auf tragische Weise mit dem der Toten verwoben. Was hatte er getan – oder was hatte er nicht getan?</p>
+        <p>Bei ihrem Besuch in der kurz vor dem Abriss stehenden „Oper Haching“ macht die junge Opernsängerin Julia (Julia Häusler) Bekanntschaft mit den 3 Geistern (Lioba Schweiger, Lilly und Luka Kühn) und ihren grauen Gefolgsleuten. Eine quälende Frage lässt ihnen keine Ruhe: „Warum sitzt er da, das Gesicht verborgen, noch lange nachdem alle anderen Gäste gegangen sind?“ Das Schicksal des „letzten Gastes“ ist auf tragische Weise mit dem der Toten verwoben. Was hatte er getan – oder was hatte er nicht getan?</p>
         <details class="more">
           <summary>Weiterlesen</summary>
           <p>Gezwungenermaßen muss Julia in die artistische Erzählweise der Toten einsteigen: ob an Trapez, Strapaten, chinesischem Mast, Vertikaltuch oder am Cube - doch Julia behält den Überblick. Singend meistert sie die bizarren Situationen, die ihre Gefühle und Stimmungen hin und her werfen. Als der Besitzer des Opernhauses Leo Schimmer (Marcus Lehmann) plötzlich auftaucht, dreht sich die Zeit tickend zurück und der Mörder tritt ins Licht.</p>
@@ -218,9 +273,9 @@
   <div class="wrap hist-head">
     <div style="grid-column:1/-1"><p class="eyebrow">Historie</p></div>
     <h2 id="h-hist">Seit <b>1988</b> auf den Brettern, die die Welt bedeuten</h2>
-    <p>Das Sporttheater präsentiert schon seit 1988 Shows auf den Brettern die die Welt bedeuten. Hier der Überblick zu 35 Jahren Showgeschichte.</p>
+    <p>Das Sporttheater präsentiert schon seit 1988 Shows auf den Brettern die die Welt bedeuten. Hier der Überblick über die Showgeschichte.</p>
   </div>
-  <ul class="strip" aria-label="Plakate aus 35 Jahren Showgeschichte" tabindex="0">
+  <ul class="strip" aria-label="Plakate aus der Showgeschichte seit 1988" tabindex="0">
 <li><img src="img/hist-60-480.webp" srcset="img/hist-60-480.webp 480w" sizes="480px" width="480" height="480" alt="Plakat „Show ’88“ in Schwarz auf grüner Fläche" loading="lazy" decoding="async"></li>
 <li><img src="img/hist-59-480.webp" srcset="img/hist-59-480.webp 480w" sizes="480px" width="480" height="479" alt="Plakat „Das Dschungelbuch – ein Sportmusical“, 1990/91" loading="lazy" decoding="async"></li>
 <li><img src="img/hist-58-480.webp" srcset="img/hist-58-480.webp 480w" sizes="480px" width="480" height="480" alt="Plakat „Vorsicht Baustelle!“, 1993, Gruppenfoto mit Absperrschild" loading="lazy" decoding="async"></li>
@@ -263,11 +318,11 @@
         <div class="frame"><img src="img/apis-600.webp" srcset="img/apis-600.webp 600w, img/apis-1024.webp 1024w" sizes="(min-width:900px) 30vw, 90vw" width="1024" height="683" alt="Luftartistinnen in violetten Kostümen an Tüchern vor Waldprojektion, Weltgymnaestrada 2019" loading="lazy" decoding="async"></div>
       </div>
       <ul>
-        <li><a href="https://youtu.be/fMM1WGKiW9Y" rel="noopener" target="_blank" rel="noopener noreferrer">„Apis Mortem“ - Deutscher Abend, Weltgymnaestrada 2019 <span>öffnet YouTube</span></a></li>
-        <li><a href="https://youtu.be/p7yc_G6SQzU" rel="noopener" target="_blank" rel="noopener noreferrer">Fishing Fish <span>öffnet YouTube</span></a></li>
-        <li><a href="https://youtu.be/E_H7crtsOSU" rel="noopener" target="_blank" rel="noopener noreferrer">Living Petticoat <span>öffnet YouTube</span></a></li>
-        <li><a href="https://youtu.be/NFkFdc5llt8" rel="noopener" target="_blank" rel="noopener noreferrer">Feuerwerk der Turnkunst on Stage <span>öffnet YouTube</span></a></li>
-        <li><a href="https://youtu.be/OiKU4-ze9Cc" rel="noopener" target="_blank" rel="noopener noreferrer">Kaleidoskop <span>öffnet YouTube</span></a></li>
+        <li><a href="https://youtu.be/fMM1WGKiW9Y" rel="noopener noreferrer" target="_blank">„Apis Mortem“ - Deutscher Abend, Weltgymnaestrada 2019 <span>öffnet YouTube</span></a></li>
+        <li><a href="https://youtu.be/p7yc_G6SQzU" rel="noopener noreferrer" target="_blank">Fishing Fish <span>öffnet YouTube</span></a></li>
+        <li><a href="https://youtu.be/E_H7crtsOSU" rel="noopener noreferrer" target="_blank">Living Petticoat <span>öffnet YouTube</span></a></li>
+        <li><a href="https://youtu.be/NFkFdc5llt8" rel="noopener noreferrer" target="_blank">Feuerwerk der Turnkunst on Stage <span>öffnet YouTube</span></a></li>
+        <li><a href="https://youtu.be/OiKU4-ze9Cc" rel="noopener noreferrer" target="_blank">Kaleidoskop <span>öffnet YouTube</span></a></li>
       </ul>
     </div>
   </div>
@@ -278,17 +333,17 @@
   <div class="wrap split">
     <div class="txt">
       <p class="eyebrow">Mitmachen &amp; Kontakt</p>
-      <h2 id="h-join">Freitags in der <b>Turnhalle</b></h2>
+      <h2 id="h-join">Mitmachen: <b>Training</b> in Oberhaching</h2>
       <dl class="facts">
         <dt>Leitung</dt><dd>Dr. Verena Kanoldt</dd>
-        <dt>Adresse</dt><dd>Turnhalle des Gymnasium<br>Kastanienallee 20<br>82041 Oberhaching</dd>
+        <dt>Trainingsort</dt><dd>Turnhalle des Gymnasium<br>Kastanienallee 20<br>82041 Oberhaching</dd>
         <dt>Trainingszeiten</dt><dd>Freitags 19:45 - 22:00</dd>
       </dl>
       <div class="acts">
-        <a class="btn" href="mailto:vkanoldt@aol.com?subject=Anfrage%20Sporttheater" target="_blank" rel="noopener noreferrer">E-Mail schreiben</a>
-        <a class="btn ghost" href="https://www.openstreetmap.org/search?query=Kastanienallee%2020%2C%2082041%20Oberhaching" rel="noopener" target="_blank" rel="noopener noreferrer">Route <span class="note">(OpenStreetMap)</span></a>
+        <a class="btn plausible-event-name=Kontakt+Mail" href="mailto:vkanoldt@aol.com?subject=Anfrage%20Sporttheater" target="_blank" rel="noopener noreferrer">E-Mail schreiben</a>
+        <a class="btn ghost" href="https://www.openstreetmap.org/search?query=Kastanienallee%2020%2C%2082041%20Oberhaching" rel="noopener noreferrer" target="_blank">Route <span class="note">(OpenStreetMap)</span></a>
       </div>
-      <p class="social"><a class="ul" href="https://www.instagram.com/sporttheater.muenchen" rel="noopener" target="_blank" rel="noopener noreferrer">Instagram: @sporttheater.muenchen</a></p>
+      <p class="social"><a class="ul" href="https://www.instagram.com/sporttheater.muenchen" rel="noopener noreferrer" target="_blank">Instagram: @sporttheater.muenchen</a></p>
     </div>
     <div class="pic"><div class="frame"><img src="img/kontakt-700.webp" srcset="img/kontakt-700.webp 700w, img/kontakt-1200.webp 1200w" sizes="(min-width:900px) 40vw, 90vw" width="1200" height="803" alt="Darsteller mit Zylinder und ausgebreiteten Armen, umgeben von Kindern in Tierkostümen, im Hintergrund applaudierendes Publikum" loading="lazy" decoding="async"></div></div>
   </div>
@@ -328,12 +383,16 @@
       <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist der TSV Oberhaching-Deisenhofen e.V., Bahnhofstr. 13, 82041 Oberhaching (Kontakt siehe Impressum). Fragen zum Datenschutz: <a href="mailto:datenschutz@sporttheater.de" target="_blank" rel="noopener noreferrer">datenschutz@sporttheater.de</a></p>
       <!-- TODO Sven: confirm datenschutz@sporttheater.de exists and who reads it -->
       <h3>Diese Website</h3>
-      <p>Die Seite besteht aus statischen Dateien. Sie setzt keine Cookies, speichert nichts im Browser, nutzt keine Analyse- oder Tracking-Dienste, hat keine Formulare und bindet keine Inhalte Dritter ein. Schriftarten und Bilder liegen auf dem eigenen Server. Deshalb ist kein Cookie-Banner nötig.</p>
+      <p>Die Seite besteht aus statischen Dateien. Sie setzt keine Cookies, hat keine Formulare und lädt keine Schriftarten, Karten oder Videos von Dritten. Schriftarten und Bilder liegen auf dem eigenen Server. Ein Skript von Plausible Analytics zur Reichweitenmessung wird geladen (siehe unten). Da wir keine Cookies setzen, nichts auf Ihrem Gerät ablegen und keine Nutzerprofile bilden, verzichten wir auf ein Cookie-Banner.</p>
+      <!-- TODO Sven: have the club's Datenschutzbeauftragter confirm the Plausible wording (no banner, Art. 6 Abs. 1 lit. f, DPA with Plausible, Cloudflare as recipient) -->
+      <h3>Reichweitenmessung mit Plausible</h3>
+      <p>Wir nutzen Plausible Analytics (Plausible Insights OÜ, Västriku 2, 50403 Tartu, Estland; Server in der EU), um zu verstehen, welche Bereiche der Seite gelesen werden. Plausible setzt keine Cookies und legt keine Daten auf Ihrem Gerät ab. Das Skript liest lediglich einen Schlüssel im lokalen Speicher Ihres Browsers (<code>plausible_ignore</code>), mit dem Betreiber ihre eigenen Besuche ausschließen; es schreibt dort nichts hinein. Plausible erzeugt keine Nutzerprofile und erkennt Besucher nicht über mehrere Tage oder Websites wieder, es gibt kein websiteübergreifendes Tracking. Erfasst werden die aufgerufene Seite, die Herkunftsseite, Browser, Betriebssystem, Gerätetyp, grobes Land, die Verweildauer und Scrolltiefe sowie Klicks auf Links nach außen und auf Kontaktlinks. Ihre IP-Adresse wird nur kurzzeitig zur Verarbeitung der Anfrage genutzt und nicht gespeichert. Es werden keine personenbezogenen Daten erfasst.</p>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer datensparsamen Reichweitenmessung). Sie können der Messung widersprechen (Art. 21 DSGVO), etwa über <a href="mailto:datenschutz@sporttheater.de" target="_blank" rel="noopener noreferrer">datenschutz@sporttheater.de</a>. Mit dem Tracking-Schutz Ihres Browsers oder einem Werbeblocker unterbleibt die Messung. Mit Plausible besteht ein Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO).</p>
       <h3>Server-Logfiles</h3>
-      <!-- TODO Sven: hoster name and log retention -->
-      <p>Beim Aufruf der Seite verarbeitet der Hosting-Anbieter technisch bedingt Verbindungsdaten (IP-Adresse, Datum und Uhrzeit, aufgerufene Datei, Browser-Angaben), um die Seite auszuliefern und den sicheren Betrieb zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem stabilen und sicheren Betrieb). Die Daten werden nur so lange gespeichert, wie dafür nötig, und nicht mit anderen Daten zusammengeführt.</p>
+      <!-- TODO Sven: log retention at Cloudflare and EU-US transfer basis (Data Privacy Framework or SCCs) to be confirmed -->
+      <p>Die Seite wird über Cloudflare Pages ausgeliefert (Cloudflare, Inc., USA). Beim Aufruf verarbeitet der Hosting-Anbieter technisch bedingt Verbindungsdaten (IP-Adresse, Datum und Uhrzeit, aufgerufene Datei, Browser-Angaben), um die Seite auszuliefern und den sicheren Betrieb zu gewährleisten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem stabilen und sicheren Betrieb). Die Daten werden nur so lange gespeichert, wie dafür nötig, und nicht mit anderen Daten zusammengeführt. Für die Übermittlung in die USA stützt sich Cloudflare auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln.</p>
       <h3>Links zu anderen Seiten</h3>
-      <p>Die Seite enthält Links zu YouTube, Instagram, Google Formulare (Filmbestellung) und OpenStreetMap. Sie führen erst nach Ihrem Klick auf die jeweilige Seite. Ab dann gelten die Datenschutzhinweise des jeweiligen Anbieters; wir erhalten keine Daten aus diesem Besuch.</p>
+      <p>Die Seite enthält Links zu YouTube, Instagram, Google Formulare (Filmbestellung) und OpenStreetMap. Sie führen erst nach Ihrem Klick auf die jeweilige Seite. Ab dann gelten die Datenschutzhinweise des jeweiligen Anbieters. Beim Klick auf einen solchen Link erfasst Plausible lediglich, dass ein Klick auf diese Adresse stattgefunden hat.</p>
       <h3>Kontakt per E-Mail</h3>
       <p>Wenn Sie uns schreiben, verarbeiten wir Ihre E-Mail-Adresse und den Inhalt der Nachricht, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. f DSGVO, bei Vertragsbezug lit. b). Wir löschen die Nachricht, sobald die Anfrage erledigt ist und keine Aufbewahrungspflicht besteht.</p>
       <h3>Ihre Rechte</h3>
@@ -348,7 +407,7 @@
       </ul>
       <p style="margin-top:.8em">Wenden Sie sich dazu an <a href="mailto:datenschutz@sporttheater.de" target="_blank" rel="noopener noreferrer">datenschutz@sporttheater.de</a>.</p>
       <h3>Beschwerderecht</h3>
-      <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständig für uns ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, <a href="https://www.lda.bayern.de" rel="noopener" target="_blank" rel="noopener noreferrer">www.lda.bayern.de</a>.</p>
+      <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständig für uns ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, <a href="https://www.lda.bayern.de" rel="noopener noreferrer" target="_blank">www.lda.bayern.de</a>.</p>
       <h3>Änderungen</h3>
       <p>Wir passen diese Erklärung an, wenn sich die Website oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung.</p>
     </details>
@@ -361,7 +420,7 @@
     <ul>
       <li><a href="#impressum">Impressum</a></li>
       <li><a href="#datenschutz">Datenschutz</a></li>
-      <li><a href="https://www.instagram.com/sporttheater.muenchen" rel="noopener" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      <li><a href="https://www.instagram.com/sporttheater.muenchen" rel="noopener noreferrer" target="_blank">Instagram</a></li>
     </ul>
   </div>
 </div>

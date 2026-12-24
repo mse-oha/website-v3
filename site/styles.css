@@ -68,7 +68,8 @@ ul{margin:0;padding:0;list-style:none}
 .hero h1{font-weight:300;font-size:clamp(2.7rem,9.2vw,7.6rem);line-height:.95;letter-spacing:-.02em}
 .hero h1 span{display:block}
 .hero h1 b{font-weight:800}
-.hero .by{margin:clamp(1.4rem,3vh,2.2rem) 0 1.8rem;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--beige)}
+.hero .tag{margin:clamp(1.2rem,2.6vh,1.8rem) 0 .5rem;max-width:34ch;font:500 clamp(1.15rem,2vw,1.55rem)/1.35 var(--head);text-wrap:balance}
+.hero .by{margin:0 0 1.8rem;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--beige)}
 .hero .acts{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
 .rule{display:block;width:56px;height:4px;background:var(--y);margin-bottom:1.4rem}
 @media (prefers-reduced-motion:no-preference){
@@ -120,6 +121,7 @@ a.frame:hover img{transform:scale(1.03)}
 .who .banner{margin-bottom:clamp(40px,6vw,80px)}
 .who .banner img{aspect-ratio:21/9;object-fit:cover;object-position:50% 35%}
 .who .q{grid-column:1/span 7}
+.who .sum{margin-bottom:2rem;color:var(--beige)}
 .who .g{grid-column:9/span 4}
 blockquote{margin:0;font:italic 300 clamp(1.45rem,2.8vw,2.25rem)/1.35 var(--head);text-wrap:pretty}
 blockquote sup a{font:600 .5em var(--body);color:var(--y);text-decoration:none;padding:0 .2em}
@@ -236,3 +238,8 @@ dialog img{max-width:min(94vw,1200px);max-height:86dvh;width:auto;height:auto;ob
 @media (max-width:480px){.btn{width:100%;justify-content:center}.hero .acts .note{width:100%}}
 @media print{.hdr,.hero img{display:none}}
 .gallery.fill::after{display:none}
+
+/* 404 */
+.nf{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:72px}
+.nf h1{font-weight:300;font-size:clamp(2.4rem,7vw,5.5rem);line-height:1;margin-bottom:1.6rem}
+.nf h1 b{font-weight:800}
