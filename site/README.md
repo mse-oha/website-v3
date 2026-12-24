@@ -44,7 +44,7 @@ Cloudflare-Einstellungen, die aus bleiben müssen (sie injizieren Skripte oder v
 - `TODO Sven: have the club's Datenschutzbeauftragter confirm the Plausible wording` - Datenschutz, Abschnitt Reichweitenmessung (kein Banner, Rechtsgrundlage, AV-Vertrag, Cloudflare als Empfänger).
 - `TODO Sven: log retention at Cloudflare and EU-US transfer basis ...` - Datenschutz, Server-Logfiles.
 
-Weitere offene Punkte: Bildrechte an den Ensemble-Fotos ("Privat"), Club-Domain (`tsv-oberhaching.org` vs `.de`), Telefonnummer im JSON-LD ist die des Vereins, `geo` im JSON-LD fehlt (Koordinaten Kastanienallee 20 eintragen), Event-Markup erst bei datiertem Termin.
+Weitere offene Punkte: Bildrechte an den Ensemble-Fotos ("Privat"), Club-Domain: `.de` leitet auf `.org` weiter, Webseiten-Links zeigen auf `.org`, Mailadressen bleiben `@tsv-oberhaching.de`, Telefonnummer im JSON-LD ist die des Vereins, `geo` im JSON-LD fehlt (Koordinaten Kastanienallee 20 eintragen), Event-Markup erst bei datiertem Termin.
 
 ## Lighthouse neu messen
 
