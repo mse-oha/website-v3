@@ -54,3 +54,11 @@ Lighthouse 13 braucht Node 22 (`URL.parse`); unter Node 20 liefert die SEO-Kateg
     fnm exec --using=22 npx lighthouse http://localhost:8000/ --preset=desktop --chrome-flags="--headless=new" --output=json --output=html --output-path=lh-desktop
 
 Auf `localhost` fehlen Kompression, Cache-Header und CSP; `canonical` zeigt auf `www.sporttheater.de` und gehört auf der echten Domain gemessen. Mobile Performance schwankt um +-1.
+
+## Deployment per GitHub Actions
+
+- Pull request to `main`: `.github/workflows/deploy.yml` deploys `site/` to the Pages preview alias `pr-<number>.sporttheater.pages.dev` and comments the URL on the PR.
+- Merge or push to `main`: the same workflow deploys to production (`www.sporttheater.de`).
+- Repository secrets: `CLOUDFLARE_API_TOKEN` (account token, only "Cloudflare Pages: Edit") and `CLOUDFLARE_ACCOUNT_ID`.
+- Actions are pinned by commit SHA; Dependabot proposes updates weekly. Bump `wranglerVersion` in the workflow by hand.
+- Manual deploy stays possible as a fallback: `npx wrangler@latest pages deploy site --project-name sporttheater --branch main`.
