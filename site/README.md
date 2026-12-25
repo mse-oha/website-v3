@@ -55,10 +55,10 @@ Lighthouse 13 braucht Node 22 (`URL.parse`); unter Node 20 liefert die SEO-Kateg
 
 Auf `localhost` fehlen Kompression, Cache-Header und CSP; `canonical` zeigt auf `www.sporttheater.de` und gehört auf der echten Domain gemessen. Mobile Performance schwankt um +-1.
 
-## Deployment per GitHub Actions
+## Deployment per Cloudflare Git integration
 
-- Pull request to `main`: `.github/workflows/deploy.yml` deploys `site/` to the Pages preview alias `pr-<number>.sporttheater.pages.dev` and comments the URL on the PR.
-- Merge or push to `main`: the same workflow deploys to production (`www.sporttheater.de`).
-- Repository secrets: `CLOUDFLARE_API_TOKEN` (account token, only "Cloudflare Pages: Edit") and `CLOUDFLARE_ACCOUNT_ID`.
-- Actions are pinned by commit SHA; Dependabot proposes updates weekly. Bump `wranglerVersion` in the workflow by hand.
+- The Pages project `sporttheater` is connected to `mse-oha/website-v3` (production branch `main`, build command empty, output directory `site`). No token or secret lives in GitHub.
+- Pull request: Cloudflare builds a preview at `<branch>.sporttheater.pages.dev`, comments the URL on the PR and reports a check run.
+- Merge to `main`: Cloudflare deploys production (`www.sporttheater.de`).
+- `main` is protected: PR required, one approval (org admins may bypass), Cloudflare check must pass, squash merge only.
 - Manual deploy stays possible as a fallback: `npx wrangler@latest pages deploy site --project-name sporttheater --branch main`.
